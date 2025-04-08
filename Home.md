@@ -19,18 +19,18 @@ Com jogabilidade baseada em diálogos, exploração e decisões sutis, o jogo pr
 
 O jogo é dividido em cinco capítulos, cada um representando um dia significativo em uma fase da vida do protagonista:
 
-*     Infância (brincadeiras, descobertas, relação com os pais)
-*     Adolescência (conflitos, identidade, amizades e distância emocional)
-*     Juventude (escolhas profissionais, romances, independência)
-*     Vida Adulta (responsabilidades, reencontros, amadurecimento)
-*     Velhice (reflexão, legado, conexões mantidas ou perdidas)
+* Infância (brincadeiras, descobertas, relação com os pais)
+* Adolescência (conflitos, identidade, amizades e distância emocional)
+* Juventude (escolhas profissionais, romances, independência)
+* Vida Adulta (responsabilidades, reencontros, amadurecimento)
+* Velhice (reflexão, legado, conexões mantidas ou perdidas)
 
 Em cada capítulo:
 
-*     O jogador explora um ambiente (casa, bairro, escola, trabalho, etc.)
-*     Interage com NPCs via sistema de diálogo ramificado
-*     Encontra objetos e locais que ativam memórias ou reflexões internas
-*     Toma decisões pequenas e grandes que mudam o rumo de relações e alteram eventos futuros
+* O jogador explora um ambiente (casa, bairro, escola, trabalho, etc.)
+* Interage com NPCs via sistema de diálogo ramificado
+* Encontra objetos e locais que ativam memórias ou reflexões internas
+* Toma decisões pequenas e grandes que mudam o rumo de relações e alteram eventos futuros
 
 Não há combate, barra de vida ou falhas. A experiência é contemplativa, emocional e imersiva, com foco em narrativa e construção de mundo.
 
@@ -59,14 +59,17 @@ Esse ciclo emocional cria uma jornada profundamente pessoal, diferente para cada
 * Sistema básico de memória/decisão com influência nos capítulos seguintes
 * Estética visual completa para esses três estágios da vida
 * Interface simples e acessível (sem menus complexos ou inventário)
+
 **Luz Amarela**
 * Mini jogos simbólicos (como empinar pipa, desenhar, escrever bilhetes)
 * Sistema de memórias visuais (como um mural ou diário)
 * Sistema de diálogo com maior variação emocional (expressões, gestos)
 * Mais locais exploráveis no bairro conforme as fases da vida
+
 **Luz Vermelha**
 * Árvore de decisões altamente ramificada com dezenas de finais
 * Sistema de gerenciamento de inventário
+
 **Cronograma**
 * Pré-produção e prototipagem: 2 meses
 * Desenvolvimento dos 3 capítulos jogáveis: 5-6 meses
