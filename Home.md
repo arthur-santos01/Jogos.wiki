@@ -2,7 +2,7 @@
 
 ### Visão Geral do Jogo
 
-Público-alvo:<br>
+Público-alvo: jovens, jogadores casuais<br>
 Tipo: Aventura<br>
 Plataforma: PC<br>
 Gênero: Simulação, RPG, atmosférico<br>
