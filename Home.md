@@ -14,11 +14,14 @@ Data de Lançamento:<br>
 Objetivo: Você acorda como uma criança e se move pelo mundo interagindo com seus familiares, amigos e vizinhos. Quando o dia acabar, você acorda na próxima fase de sua vida, e suas próximas interações serão influenciadas pelas anteriores. Você anda pela sua casa e pelo seu bairro, e suas ações incluem apenas diálogos e certas decisões e respeito de elementos que você encontra pela rua. O plano é que o jogador experimente nostalgia, empatia e reflita sobre as fases de sua própria vida.
 
 ### Conjunto de Recursos
+Sistema de diálogos com ramificações<br>
+Sistema de causa e efeito não linear<br>
+Ambiente interativo
 
 ### Funções da equipe
-Arthur:<br>
-Laiz:<br>
-Mayra:<br>
+Arthur: Design narrativo e design de níveis (com foco em interação), detalhamento do roteiro.<br>
+Laiz:Direção de arte e estilo Visual, design de interface do usuário (UI) e experiência do usuário (UX), criação de assets visuais (personagens e cenários iniciais).<br>
+Mayra: Design de sistemas e mecânicas, pesquisa e implementação de áudio, gerenciamento do projeto e organização.<br>
 
 ### A Competição
 
