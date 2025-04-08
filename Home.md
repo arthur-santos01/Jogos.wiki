@@ -11,7 +11,7 @@ Data de Lançamento: [a definir]<br>
 
 ### High Concept Statement
 
-Você acorda como uma criança e se move pelo mundo interagindo com seus familiares, amigos e vizinhos. Quando o dia termina, você desperta na fase seguinte da sua vida — adolescência, juventude, vida adulta e, por fim, velhice.
+Você acorda como uma criança e se move pelo mundo interagindo com seus familiares, amigos e vizinhos. Quando o dia termina, você desperta na fase seguinte da sua vida, indo de adolescência, juventude, vida adulta até, por fim, velhice.
 As decisões feitas anteriormente — desde algo simples como ignorar um amigo até algo profundo como confortar alguém num momento difícil — impactam diretamente os diálogos, o ambiente e as relações futuras.
 Com jogabilidade baseada em diálogos, exploração e decisões sutis, o jogo promove nostalgia, empatia e reflexão pessoal.
 
@@ -19,7 +19,7 @@ Com jogabilidade baseada em diálogos, exploração e decisões sutis, o jogo pr
 
 O jogo é dividido em cinco capítulos, cada um representando um dia significativo em uma fase da vida do protagonista:
 
-* Infância (brincadeiras, descobertas, relação com os pais)
+* Infância (brincadeiras, descobertas, relação com a família)
 * Adolescência (conflitos, identidade, amizades e distância emocional)
 * Juventude (escolhas profissionais, romances, independência)
 * Vida Adulta (responsabilidades, reencontros, amadurecimento)
@@ -35,7 +35,7 @@ Em cada capítulo:
 Não há combate, barra de vida ou falhas. A experiência é contemplativa, emocional e imersiva, com foco em narrativa e construção de mundo.
 
 ### Conjunto de Recursos
-Sistema de diálogos com ramificações<br>
+Sistema de diálogos com ramificações (utilização do Dialogue Manager, um asset do Godot)<br>
 Sistema de causa e efeito não linear<br>
 Ambiente interativo
 
