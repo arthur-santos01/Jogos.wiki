@@ -2,12 +2,12 @@
 
 ### Visão Geral do Jogo
 
-Público-alvo:
-Tipo: Aventura
-Plataforma: PC
-Gênero: Simulação, RPG, atmosférico
-Número de jogadores: 1
-Data de Lançamento:
+Público-alvo:<br>
+Tipo: Aventura<br>
+Plataforma: PC<br>
+Gênero: Simulação, RPG, atmosférico<br>
+Número de jogadores: 1<br>
+Data de Lançamento:<br>
 
 ### High Concept Statement
 
@@ -16,9 +16,9 @@ Objetivo: Você acorda como uma criança e se move pelo mundo interagindo com se
 ### Conjunto de Recursos
 
 ### Funções da equipe
-Arthur:
-Laiz:
-Mayra:
+Arthur:<br>
+Laiz:<br>
+Mayra:<br>
 
 ### A Competição
 
