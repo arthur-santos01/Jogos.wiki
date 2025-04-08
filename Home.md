@@ -7,7 +7,7 @@ Tipo: Aventura<br>
 Plataforma: PC<br>
 Gênero: Simulação, RPG, atmosférico<br>
 Número de jogadores: 1<br>
-Data de Lançamento: 30/06/2025<br>
+Data de Lançamento: 30/07/2025<br>
 
 ### High Concept Statement
 
